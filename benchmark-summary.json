@@ -1,0 +1,14 @@
+{
+  "ttft_ms": 638.2729199831374,
+  "tpot_ms": 84.09818238116772,
+  "output_tps": 10.871181556864114,
+  "mtp_acceptance": {
+    "k": 1,
+    "accepted": 246,
+    "proposed": 318,
+    "rounds": 318,
+    "rate": 0.7735849056603774,
+    "accepted_per_round": 0.7735849056603774,
+    "requests": 9
+  }
+}
